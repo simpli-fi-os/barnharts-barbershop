@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barnhart's Barbershop — classic cuts on the Denton, TX square. Walk-ins welcome, late-night hours. Winner of Best of Denton 5 years running. Book your cut today.">
+    <title>Barnhart's Barbershop — Classic Cuts on the Denton Square</title>
+
+    <!-- JSON-LD: BarberShop Schema (GEO Pillar 1) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BarberShop",
+        "name": "Barnhart's Barbershop",
+        "description": "Classic barbershop on the historic Denton, TX square. Owned by Gary Barnhart. Haircuts, beard trims, hot towel shaves, and more. Winner of Best of Denton 5 years running. Walk-ins welcome, open late.",
+        "telephone": "+1-903-830-1329",
+        "email": "barnhartsbarbershop@gmail.com",
+        "url": "https://simpli-fi-os.github.io/barnharts-barbershop/",
+        "image": "",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "110 W Oak St, Suite B",
+            "addressLocality": "Denton",
+            "addressRegion": "TX",
+            "postalCode": "76201",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "33.2148",
+            "longitude": "-97.1331"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday"],
+                "opens": "08:00",
+                "closes": "22:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Tuesday","Thursday","Friday","Saturday"],
+                "opens": "09:00",
+                "closes": "22:30"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Wednesday"],
+                "opens": "09:00",
+                "closes": "22:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Sunday"],
+                "opens": "08:00",
+                "closes": "21:00"
+            }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.6",
+            "reviewCount": "136"
+        },
+        "priceRange": "$$",
+        "award": "Best of Denton — 5 Consecutive Years"
+    }
+    </script>
+
+    <!-- JSON-LD: FAQ Schema (GEO Pillar 3) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Where is Barnhart's Barbershop located?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Barnhart's Barbershop is located at 110 W Oak St, Suite B in Denton, TX 76201, right on the historic Denton town square."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What are Barnhart's Barbershop hours?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Barnhart's is open late — Monday and Wednesday 8-9 AM to 10 PM, Tuesday, Thursday, Friday, and Saturday 9 AM to 10:30 PM, and Sunday 8 AM to 9 PM."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Does Barnhart's Barbershop take walk-ins?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, walk-ins are welcome. Appointments are preferred and can be booked online, but you're always welcome to stop by."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What services does Barnhart's Barbershop offer?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Barnhart's offers haircuts, clipper cuts, scissor cuts, buzz cuts, beard trims, hot towel shaves, straight razor shaves, head shaves, kids cuts, bang trims, wash and style, and gender-affirming hair styles."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Who owns Barnhart's Barbershop?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Barnhart's Barbershop is owned by Gary Barnhart, a Class A licensed barber who opened the shop on the Denton square in August 2022. The shop has won Best of Denton for 5 consecutive years."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        /* ============================================
+           BARNHART'S BARBERSHOP — Classic, Clean, Sharp
+           ============================================ */
+        :root {
+            --color-primary: #1c1c1c;
+            --color-secondary: #c9a96e;
+            --color-accent: #8b6f3a;
+            --color-bg: #f7f5f0;
+            --color-bg-dark: #1c1c1c;
+            --color-bg-warm: #eee9df;
+            --color-text: #2a2a2a;
+            --color-text-light: #6b6560;
+            --color-white: #ffffff;
+            --color-stripe: #c9a96e;
+            --font-heading: Georgia, 'Times New Roman', serif;
+            --font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            --max-width: 1100px;
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text);
+            background: var(--color-bg);
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--color-accent);
+            text-decoration: none;
+        }
+
+        a:hover { text-decoration: underline; }
+
+        .container {
+            width: 90%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        /* ============================================
+           HEADER
+           ============================================ */
+        header {
+            background: var(--color-primary);
+            color: var(--color-white);
+            padding: 1rem 0;
+            border-bottom: 3px solid var(--color-secondary);
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        header h1 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+        }
+
+        header h1 span {
+            color: var(--color-secondary);
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        nav a {
+            color: var(--color-white);
+            margin-left: 1.5rem;
+            font-size: 0.9rem;
+            opacity: 0.85;
+            letter-spacing: 0.3px;
+        }
+
+        nav a:hover {
+            opacity: 1;
+            text-decoration: none;
+            color: var(--color-secondary);
+        }
+
+        /* ============================================
+           HERO
+           ============================================ */
+        .hero {
+            background: var(--color-bg-dark);
+            color: var(--color-white);
+            padding: 5rem 0 4.5rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hair-canvas-wrap {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .hair-canvas-wrap canvas {
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Sound toggle button */
+        .sound-toggle {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 50;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 169, 110, 0.3);
+            background: rgba(28, 28, 28, 0.85);
+            color: var(--color-primary);
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(6px);
+            transition: border-color 0.3s, background 0.3s;
+        }
+        .sound-toggle:hover {
+            border-color: rgba(201, 169, 110, 0.6);
+            background: rgba(40, 40, 40, 0.95);
+        }
+        .sound-toggle.muted {
+            color: #555;
+            border-color: rgba(100, 100, 100, 0.3);
+        }
+
+        /* Hair pile & vacuum easter egg below footer */
+        .floor-canvas {
+            display: block;
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(to bottom, transparent 0%, #1a1611 25%, #151210 100%);
+        }
+
+        header, main, footer, .barber-stripe {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.35;
+            pointer-events: none;
+        }
+
+        .hero .container { position: relative; z-index: 1; }
+
+        .hero .award-badge {
+            display: inline-block;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--color-secondary);
+            border: 1px solid var(--color-secondary);
+            padding: 0.4rem 1.2rem;
+            border-radius: 2px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h2 {
+            font-family: var(--font-heading);
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            font-weight: normal;
+        }
+
+        .hero h2 strong {
+            color: var(--color-secondary);
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            opacity: 0.85;
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.9rem 2.2rem;
+            border-radius: 3px;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+        }
+
+        .btn-gold {
+            background: var(--color-secondary);
+            color: var(--color-primary);
+        }
+
+        .btn-gold:hover {
+            background: #d4b578;
+            text-decoration: none;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 2px solid rgba(255,255,255,0.3);
+            color: var(--color-white);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--color-secondary);
+            color: var(--color-secondary);
+            text-decoration: none;
+        }
+
+        /* ============================================
+           BARBER POLE STRIPE (section divider)
+           ============================================ */
+        .barber-stripe {
+            height: 6px;
+            background: repeating-linear-gradient(
+                120deg,
+                #c9a96e 0px,
+                #c9a96e 10px,
+                var(--color-primary) 10px,
+                var(--color-primary) 20px,
+                #b8372a 20px,
+                #b8372a 30px,
+                var(--color-primary) 30px,
+                var(--color-primary) 40px
+            );
+        }
+
+        /* ============================================
+           SECTIONS
+           ============================================ */
+        section { padding: 3.5rem 0; }
+
+        .bg-dark {
+            background: var(--color-bg-dark);
+            color: var(--color-white);
+        }
+
+        .bg-warm { background: var(--color-bg-warm); }
+
+        section h2 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--color-primary);
+            margin-bottom: 1.5rem;
+            font-weight: normal;
+        }
+
+        .bg-dark h2 { color: var(--color-white); }
+
+        /* Gold underline accent on section headings */
+        section h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background: var(--color-secondary);
+            margin-top: 0.6rem;
+        }
+
+        /* ============================================
+           ABOUT
+           ============================================ */
+        .about p {
+            max-width: 750px;
+            margin-bottom: 1rem;
+        }
+
+        .about .fact-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 2px solid var(--color-secondary);
+        }
+
+        .fact {
+            text-align: center;
+        }
+
+        .fact strong {
+            display: block;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--color-secondary);
+            margin-bottom: 0.2rem;
+        }
+
+        .fact span {
+            font-size: 0.8rem;
+            color: var(--color-text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* ============================================
+           SERVICES
+           ============================================ */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .service-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 4px;
+            padding: 1.5rem;
+            transition: border-color 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: var(--color-secondary);
+        }
+
+        .service-card h3 {
+            font-family: var(--font-heading);
+            color: var(--color-secondary);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+            font-weight: normal;
+        }
+
+        .service-card p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+
+        /* ============================================
+           PHOTO GALLERY (Placeholders)
+           ============================================ */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .photo-placeholder {
+            background: var(--color-white);
+            border: 2px dashed var(--color-secondary);
+            border-radius: 6px;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-light);
+            font-size: 0.9rem;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .photo-placeholder .camera-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            opacity: 0.4;
+        }
+
+        .photo-placeholder .caption {
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            font-size: 0.95rem;
+            margin-bottom: 0.3rem;
+        }
+
+        /* ============================================
+           REVIEWS
+           ============================================ */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+
+        .review {
+            padding: 1.5rem;
+            background: var(--color-white);
+            border-radius: 4px;
+            border-left: 3px solid var(--color-secondary);
+        }
+
+        .review blockquote {
+            font-family: var(--font-heading);
+            font-style: italic;
+            margin-bottom: 0.75rem;
+            line-height: 1.6;
+            font-size: 1.05rem;
+        }
+
+        .review cite {
+            font-size: 0.85rem;
+            color: var(--color-text-light);
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        .review .stars {
+            color: var(--color-secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        /* ============================================
+           FAQ
+           ============================================ */
+        .faq-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .faq-item:last-child { border-bottom: none; }
+
+        .faq-item h3 {
+            color: var(--color-secondary);
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+            font-family: var(--font-heading);
+            font-weight: normal;
+        }
+
+        .faq-item h3::after { display: none; }
+
+        .faq-item p { opacity: 0.85; }
+
+        /* ============================================
+           CONTACT
+           ============================================ */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+
+        .contact-card {
+            background: var(--color-white);
+            padding: 1.5rem;
+            border-radius: 4px;
+            border-top: 3px solid var(--color-secondary);
+        }
+
+        .contact-card h3 {
+            color: var(--color-primary);
+            font-family: var(--font-heading);
+            margin-bottom: 0.5rem;
+            font-weight: normal;
+        }
+
+        .contact-card h3::after { display: none; }
+
+        .contact-card a {
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        /* ============================================
+           COMMUNITY
+           ============================================ */
+        .community-note {
+            max-width: 700px;
+            margin: 1.5rem 0;
+            padding: 1.5rem;
+            background: var(--color-white);
+            border-left: 3px solid var(--color-secondary);
+            border-radius: 0 4px 4px 0;
+        }
+
+        .community-note p {
+            margin-bottom: 0.5rem;
+        }
+
+        .community-note p:last-child { margin-bottom: 0; }
+
+        /* ============================================
+           FOOTER
+           ============================================ */
+        footer {
+            background: var(--color-primary);
+            color: var(--color-white);
+            text-align: center;
+            padding: 2rem 0;
+            font-size: 0.85rem;
+            border-top: 3px solid var(--color-secondary);
+        }
+
+        footer p { margin-bottom: 0.3rem; }
+
+        footer .credit {
+            opacity: 0.5;
+            font-size: 0.8rem;
+        }
+
+        footer .credit a { color: var(--color-secondary); }
+
+        /* ============================================
+           RESPONSIVE
+           ============================================ */
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a { margin: 0 0.6rem; }
+
+            .hero { padding: 3.5rem 0 3rem; }
+            .hero h2 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+            section { padding: 2.5rem 0; }
+        }
+
+        @media (max-width: 375px) {
+            header h1 { font-size: 1.2rem; }
+            .hero h2 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header>
+        <div class="container">
+            <h1>Barnhart's <span>Barbershop</span></h1>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+        <canvas id="hairCanvas"></canvas>
+        <div class="container">
+            <div class="award-badge">Best of Denton &mdash; 5 Years Running</div>
+            <h2>A Real Barbershop<br><span style="color: var(--color-secondary);">on the</span> <strong>Denton Square</strong></h2>
+            <p>Classic cuts, hot towel shaves, and late-night hours. Walk-ins welcome. Owned and operated by Gary Barnhart since 2022.</p>
+            <div class="hero-btns">
+                <a href="tel:+19038301329" class="btn btn-gold">Call to Book</a>
+                <a href="#services" class="btn btn-outline">See Services</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="barber-stripe"></div>
+
+    <main>
+        <!-- ========== ABOUT ========== -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2>The Shop</h2>
+                <p>
+                    Barnhart's Barbershop sits right on the historic Denton town square — the kind of spot where you walk in for a haircut and leave feeling like you just hung out with a friend. Gary Barnhart opened the doors in August 2022, and within six months, the shop had already won Best of Denton. It's won every year since.
+                </p>
+                <p>
+                    Gary earned his Class A Barber License at Texas Barber College in Dallas and spent years building a clientele across Denton — including UNT athletes — before going out on his own. He even started as a mobile barber, cutting hair behind a bar from 6 PM to 2 AM. That hustle is still in the DNA of the shop: Barnhart's stays open until 10 or 10:30 most nights, long after every other barbershop in town has closed.
+                </p>
+                <p>
+                    The shop is welcoming to everyone. Barnhart's is one of the few openly LGBTQIA+-friendly barbershops in the Denton area, and offers gender-affirming hair styles alongside classic cuts, fades, and hot towel shaves. The vibe is relaxed, the conversation is real, and the cuts are sharp.
+                </p>
+                <div class="fact-bar">
+                    <div class="fact">
+                        <strong>5x</strong>
+                        <span>Best of Denton</span>
+                    </div>
+                    <div class="fact">
+                        <strong>4.6</strong>
+                        <span>Star Rating</span>
+                    </div>
+                    <div class="fact">
+                        <strong>Late</strong>
+                        <span>Night Hours</span>
+                    </div>
+                    <div class="fact">
+                        <strong>All</strong>
+                        <span>Are Welcome</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SERVICES ========== -->
+        <section class="bg-dark" id="services">
+            <div class="container">
+                <h2>Services</h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h3>Haircuts</h3>
+                        <p>Clipper cuts, scissor cuts, fades, tapers — whatever your style, Gary and the team dial it in. Clean lines, sharp edges, and attention to detail every time.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Beard Trims</h3>
+                        <p>Shape-ups, line-ups, full beard sculpting. Whether you're growing it out or keeping it tight, they'll make it look intentional.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Hot Towel Shaves</h3>
+                        <p>The full classic experience — hot towel, lather, straight razor. The kind of shave you can't get at home. Walk out feeling brand new.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Buzz Cuts &amp; Head Shaves</h3>
+                        <p>Quick, clean, done right. Buzz cuts for the low-maintenance crowd. Full head shaves with a straight razor for a glass-smooth finish.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Kids Cuts</h3>
+                        <p>Patient, friendly, and good with the little ones. Bring the kids in — they'll leave looking sharp and feeling cool.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Gender-Affirming Styles</h3>
+                        <p>Everyone deserves a haircut that makes them feel like themselves. Barnhart's is a safe, welcoming space for all identities and expressions.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PHOTOS ========== -->
+        <section id="photos">
+            <div class="container">
+                <h2>The Shop</h2>
+                <div class="gallery-grid">
+                    <div class="photo-placeholder">
+                        <div class="camera-icon">&#128247;</div>
+                        <div class="caption">Inside the Shop</div>
+                        <span>Photo coming soon</span>
+                    </div>
+                    <div class="photo-placeholder">
+                        <div class="camera-icon">&#128247;</div>
+                        <div class="caption">The Chair</div>
+                        <span>Photo coming soon</span>
+                    </div>
+                    <div class="photo-placeholder">
+                        <div class="camera-icon">&#128247;</div>
+                        <div class="caption">On the Square</div>
+                        <span>Photo coming soon</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== REVIEWS ========== -->
+        <section class="bg-warm" id="reviews">
+            <div class="container">
+                <h2>What People Are Saying</h2>
+                <div class="reviews-grid">
+                    <article class="review">
+                        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <blockquote>"Great conversation, fantastic cut. My new go-to spot."</blockquote>
+                        <cite>— C. Alonzo, via Google</cite>
+                    </article>
+                    <article class="review">
+                        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <blockquote>"Chill vibes, great space, talented staff and you couldn't ask for an easier booking system."</blockquote>
+                        <cite>— Kasey Francis-Eusea, via Google</cite>
+                    </article>
+                    <article class="review">
+                        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <blockquote>"The staff is super attentive and made me feel comfortable from the moment I walked in. Best barbershop in Denton, hands down."</blockquote>
+                        <cite>— Charles Dyer, via Google</cite>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== COMMUNITY ========== -->
+        <section>
+            <div class="container">
+                <h2>Part of the Community</h2>
+                <div class="community-note">
+                    <p>
+                        Barnhart's Barbershop serves as an official drop-off location for <strong>Love-pacs</strong>, a Denton non-profit that provides food packages to food-insecure school children. Stop by the shop anytime to donate — it's one more reason this isn't just a barbershop, it's a neighborhood fixture.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FAQ ========== -->
+        <section class="bg-dark" id="faq">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <article class="faq-item">
+                    <h3>Where is Barnhart's Barbershop located?</h3>
+                    <p>Right on the Denton town square — 110 W Oak St, Suite B, Denton, TX 76201. Easy to find, with plenty of street and lot parking nearby.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>What are the hours?</h3>
+                    <p>Barnhart's is open late most nights. Monday and Wednesday until 10 PM. Tuesday, Thursday, Friday, and Saturday until 10:30 PM. Sunday until 9 PM. Doors usually open between 8 and 9 AM.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>Do I need an appointment?</h3>
+                    <p>Appointments are preferred and can be booked online, but walk-ins are always welcome. If there's a chair open, you're getting a cut.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>What services do you offer?</h3>
+                    <p>Haircuts (clipper, scissor, fades), beard trims, hot towel shaves, straight razor shaves, buzz cuts, head shaves, kids cuts, bang trims, wash and style, and gender-affirming hair styles.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>Who owns Barnhart's Barbershop?</h3>
+                    <p>Gary Barnhart — a Class A licensed barber who opened the shop in August 2022. He's been cutting hair in Denton for years and the shop has won Best of Denton every year since it opened.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact">
+            <div class="container">
+                <h2>Come See Us</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3>Call or Text</h3>
+                        <a href="tel:+19038301329">(903) 830-1329</a>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Email</h3>
+                        <a href="mailto:barnhartsbarbershop@gmail.com">barnhartsbarbershop@gmail.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Find Us</h3>
+                        <p>110 W Oak St, Suite B</p>
+                        <p>Denton, TX 76201</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Barnhart's+Barbershop+110+W+Oak+St+Denton+TX" target="_blank" rel="noopener">Get Directions</a>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Hours</h3>
+                        <p>Mon, Wed: 8/9am - 10pm</p>
+                        <p>Tue, Thu-Sat: 9am - 10:30pm</p>
+                        <p>Sun: 8am - 9pm</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="barber-stripe"></div>
+
+    <!-- Sound toggle -->
+    <button class="sound-toggle muted" id="soundBtn" aria-label="Toggle sound" title="Toggle vacuum sounds">&#9834;</button>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Barnhart's Barbershop. All rights reserved.</p>
+            <p class="credit">Built by Remy | <a href="https://simpli-fi-os.github.io/web-services/">Simpli-FI OS Web Services</a></p>
+        </div>
+    </footer>
+
+    <!-- ========== HAIR PILE & VACUUM EASTER EGG ========== -->
+    <canvas class="floor-canvas" id="floorCanvas"></canvas>
+
+    <!-- ========== FALLING HAIR CANVAS ========== -->
+    <div class="hair-canvas-wrap">
+        <canvas id="fallingHair"></canvas>
+    </div>
+
+    <script>
+        // ============================================
+        // FALLING HAIR ANIMATION
+        // ============================================
+        // Thin curved strands drift down the page like
+        // fresh clippings from a barber's chair.
+        // Think of each strand like a particle in Godot —
+        // it has position, speed, rotation, and a curve shape.
+
+        const canvas = document.getElementById('fallingHair');
+        const ctx = canvas.getContext('2d');
+
+        function resize() {
+            canvas.width = window.innerWidth * 2;
+            canvas.height = window.innerHeight * 2;
+            canvas.style.width = window.innerWidth + 'px';
+            canvas.style.height = window.innerHeight + 'px';
+            ctx.scale(2, 2);
+        }
+        resize();
+
+        const strands = [];
+        const STRAND_COUNT = 30;
+        const colors = [
+            'rgba(201, 169, 110, 0.25)',
+            'rgba(201, 169, 110, 0.15)',
+            'rgba(139, 111, 58, 0.2)',
+            'rgba(60, 45, 30, 0.18)',
+            'rgba(90, 70, 45, 0.15)',
+            'rgba(201, 169, 110, 0.1)'
+        ];
+
+        function createStrand() {
+            return {
+                x: Math.random() * window.innerWidth,
+                y: -20 - Math.random() * 100,
+                length: 15 + Math.random() * 25,
+                curve: (Math.random() - 0.5) * 0.6,
+                thickness: 0.5 + Math.random() * 1,
+                speed: 0.3 + Math.random() * 0.8,
+                drift: (Math.random() - 0.5) * 0.3,
+                rotation: Math.random() * Math.PI * 2,
+                rotSpeed: (Math.random() - 0.5) * 0.01,
+                color: colors[Math.floor(Math.random() * colors.length)]
+            };
+        }
+
+        for (let i = 0; i < STRAND_COUNT; i++) {
+            const s = createStrand();
+            s.y = Math.random() * window.innerHeight;
+            strands.push(s);
+        }
+
+        function drawStrand(s) {
+            ctx.save();
+            ctx.translate(s.x, s.y);
+            ctx.rotate(s.rotation);
+            ctx.beginPath();
+            ctx.moveTo(0, -s.length / 2);
+            ctx.quadraticCurveTo(
+                s.curve * s.length,
+                0,
+                0,
+                s.length / 2
+            );
+            ctx.strokeStyle = s.color;
+            ctx.lineWidth = s.thickness;
+            ctx.lineCap = 'round';
+            ctx.stroke();
+            ctx.restore();
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+            for (let i = 0; i < strands.length; i++) {
+                const s = strands[i];
+                s.y += s.speed;
+                s.x += s.drift;
+                s.rotation += s.rotSpeed;
+
+                // Slight wobble
+                s.drift += (Math.random() - 0.5) * 0.02;
+                s.drift *= 0.99;
+
+                drawStrand(s);
+
+                // Reset when off screen
+                if (s.y > window.innerHeight + 40) {
+                    strands[i] = createStrand();
+                }
+            }
+
+            requestAnimationFrame(animate);
+        }
+
+        animate();
+
+        window.addEventListener('resize', function() {
+            ctx.setTransform(1, 0, 0, 1, 0, 0);
+            resize();
+        });
+
+        // ============================================
+        // STATIC HERO HAIR STRANDS
+        // ============================================
+        // A second set of curved strands drawn once on the
+        // hero canvas for a layered look behind the text.
+
+        const heroCanvas = document.getElementById('hairCanvas');
+        if (heroCanvas) {
+            const hCtx = heroCanvas.getContext('2d');
+            const hero = heroCanvas.parentElement;
+            heroCanvas.width = hero.offsetWidth * 2;
+            heroCanvas.height = hero.offsetHeight * 2;
+            heroCanvas.style.width = hero.offsetWidth + 'px';
+            heroCanvas.style.height = hero.offsetHeight + 'px';
+            hCtx.scale(2, 2);
+
+            const w = hero.offsetWidth;
+            const h = hero.offsetHeight;
+
+            for (let i = 0; i < 40; i++) {
+                const x = Math.random() * w;
+                const y = Math.random() * h;
+                const len = 20 + Math.random() * 40;
+                const curve = (Math.random() - 0.5) * 0.8;
+                const angle = Math.random() * Math.PI * 2;
+
+                hCtx.save();
+                hCtx.translate(x, y);
+                hCtx.rotate(angle);
+                hCtx.beginPath();
+                hCtx.moveTo(0, -len / 2);
+                hCtx.quadraticCurveTo(curve * len, 0, 0, len / 2);
+                hCtx.strokeStyle = 'rgba(201, 169, 110, ' + (0.08 + Math.random() * 0.12) + ')';
+                hCtx.lineWidth = 0.5 + Math.random() * 1;
+                hCtx.lineCap = 'round';
+                hCtx.stroke();
+                hCtx.restore();
+            }
+        }
+
+        // ============================================
+        // HAIR PILE & VACUUM — easter egg below footer
+        // Hair falls, lands on the floor, piles up,
+        // and a vacuum sweeps back and forth cleaning it.
+        // ============================================
+        var floorCanvas = document.getElementById('floorCanvas');
+        var fCtx = floorCanvas.getContext('2d');
+        var fW, fH;
+        var floorY; // the "ground" line
+
+        function resizeFloor() {
+            fW = window.innerWidth;
+            fH = 300;
+            floorY = fH * 0.82;
+            floorCanvas.width = fW * 2;
+            floorCanvas.height = fH * 2;
+            floorCanvas.style.width = fW + 'px';
+            floorCanvas.style.height = fH + 'px';
+            fCtx.setTransform(2, 0, 0, 2, 0, 0);
+        }
+        resizeFloor();
+
+        // Hair strand colors (gold, brown, dark, etc)
+        var hairColors = ['#c9a96e', '#8b6f3a', '#3c2d1e', '#5a4530', '#a08050', '#2a1e14', '#d4b87a', '#6b5530'];
+
+        // States: "falling", "landed", "sucking", "gone"
+        var floorHair = [];
+        var MAX_HAIR = 80;
+        var spawnTimer = 0;
+
+        function createFloorHair() {
+            return {
+                x: fW * 0.1 + Math.random() * fW * 0.8,
+                y: -10 - Math.random() * 40,
+                len: 6 + Math.random() * 14,
+                curve: (Math.random() - 0.5) * 0.7,
+                thickness: 0.5 + Math.random() * 1,
+                rot: Math.random() * Math.PI * 2,
+                rotSpeed: (Math.random() - 0.5) * 0.02,
+                color: hairColors[Math.floor(Math.random() * hairColors.length)],
+                opacity: 0.5 + Math.random() * 0.4,
+                speed: 0.5 + Math.random() * 1.2,
+                drift: (Math.random() - 0.5) * 0.3,
+                state: 'falling',
+                landedY: 0
+            };
+        }
+
+        // Pre-populate some hair already on the floor
+        for (var ph = 0; ph < 45; ph++) {
+            var preHair = createFloorHair();
+            preHair.state = 'landed';
+            // Scatter across the floor area
+            preHair.x = fW * 0.08 + Math.random() * fW * 0.84;
+            preHair.landedY = floorY - Math.random() * 15;
+            preHair.y = preHair.landedY;
+            preHair.rotSpeed = 0;
+            floorHair.push(preHair);
+        }
+
+        // Vacuum
+        var vac = {
+            x: fW * 0.85,
+            y: floorY - 8,
+            dir: -1,
+            speed: 0.6,
+            nozzleWidth: 70,
+            radius: 35
+        };
+
+        var floorFrame = 0;
+
+        function drawFloorHairStrand(h) {
+            fCtx.save();
+            fCtx.globalAlpha = h.opacity;
+            fCtx.translate(h.x, h.y);
+            fCtx.rotate(h.rot);
+            fCtx.beginPath();
+            fCtx.moveTo(0, -h.len / 2);
+            fCtx.quadraticCurveTo(h.curve * h.len, 0, 0, h.len / 2);
+            fCtx.strokeStyle = h.color;
+            fCtx.lineWidth = h.thickness;
+            fCtx.lineCap = 'round';
+            fCtx.stroke();
+            fCtx.restore();
+        }
+
+        function drawVacuum() {
+            fCtx.save();
+            fCtx.translate(vac.x, vac.y);
+            var R = vac.radius;
+
+            // Shadow under the robot
+            fCtx.save();
+            fCtx.globalAlpha = 0.25;
+            fCtx.beginPath();
+            fCtx.ellipse(0, 6, R + 4, 10, 0, 0, Math.PI * 2);
+            fCtx.fillStyle = '#000';
+            fCtx.fill();
+            fCtx.restore();
+
+            // Main body — circular disc (top-down view, slight 3D angle)
+            fCtx.beginPath();
+            fCtx.ellipse(0, 0, R, R * 0.55, 0, 0, Math.PI * 2);
+            var bodyGrad = fCtx.createRadialGradient(-R * 0.2, -R * 0.15, R * 0.1, 0, 0, R);
+            bodyGrad.addColorStop(0, '#444');
+            bodyGrad.addColorStop(0.4, '#333');
+            bodyGrad.addColorStop(0.85, '#2a2a2a');
+            bodyGrad.addColorStop(1, '#1a1a1a');
+            fCtx.fillStyle = bodyGrad;
+            fCtx.fill();
+
+            // Outer rim / bumper ring
+            fCtx.beginPath();
+            fCtx.ellipse(0, 0, R, R * 0.55, 0, 0, Math.PI * 2);
+            fCtx.strokeStyle = '#555';
+            fCtx.lineWidth = 2;
+            fCtx.stroke();
+
+            // Top surface — slightly lighter inner disc
+            fCtx.beginPath();
+            fCtx.ellipse(0, -2, R * 0.75, R * 0.4, 0, 0, Math.PI * 2);
+            var topGrad = fCtx.createRadialGradient(-R * 0.15, -R * 0.12, 2, 0, -2, R * 0.75);
+            topGrad.addColorStop(0, '#4a4a4a');
+            topGrad.addColorStop(0.6, '#383838');
+            topGrad.addColorStop(1, '#2e2e2e');
+            fCtx.fillStyle = topGrad;
+            fCtx.fill();
+
+            // Gold accent ring (barbershop themed)
+            fCtx.beginPath();
+            fCtx.ellipse(0, -2, R * 0.55, R * 0.3, 0, 0, Math.PI * 2);
+            fCtx.strokeStyle = '#c9a96e';
+            fCtx.lineWidth = 1.5;
+            fCtx.stroke();
+
+            // LiDAR turret on top (like RoboRock)
+            fCtx.beginPath();
+            fCtx.ellipse(0, -5, R * 0.22, R * 0.12, 0, 0, Math.PI * 2);
+            var lidarGrad = fCtx.createRadialGradient(0, -5, 1, 0, -5, R * 0.22);
+            lidarGrad.addColorStop(0, '#555');
+            lidarGrad.addColorStop(0.7, '#3a3a3a');
+            lidarGrad.addColorStop(1, '#2a2a2a');
+            fCtx.fillStyle = lidarGrad;
+            fCtx.fill();
+            fCtx.strokeStyle = '#666';
+            fCtx.lineWidth = 0.8;
+            fCtx.stroke();
+
+            // LED status light (pulsing blue = cleaning)
+            var ledPulse = 0.4 + Math.sin(floorFrame * 0.06) * 0.3;
+            fCtx.save();
+            fCtx.globalAlpha = ledPulse;
+            fCtx.beginPath();
+            fCtx.arc(0, -5, 3, 0, Math.PI * 2);
+            fCtx.fillStyle = '#4a90d9';
+            fCtx.fill();
+            // LED glow
+            var ledGlow = fCtx.createRadialGradient(0, -5, 1, 0, -5, 8);
+            ledGlow.addColorStop(0, 'rgba(74, 144, 217, 0.4)');
+            ledGlow.addColorStop(1, 'rgba(74, 144, 217, 0)');
+            fCtx.fillStyle = ledGlow;
+            fCtx.beginPath();
+            fCtx.arc(0, -5, 8, 0, Math.PI * 2);
+            fCtx.fill();
+            fCtx.restore();
+
+            // Front brush area — flat edge at front
+            var frontY = R * 0.45;
+            fCtx.beginPath();
+            fCtx.moveTo(-R * 0.6, frontY);
+            fCtx.lineTo(R * 0.6, frontY);
+            fCtx.strokeStyle = '#222';
+            fCtx.lineWidth = 3;
+            fCtx.stroke();
+
+            // Dust particles being kicked up
+            fCtx.globalAlpha = 0.2;
+            for (var dp = 0; dp < 3; dp++) {
+                var dx = -R + Math.random() * R * 2;
+                var dy = R * 0.35 + Math.random() * 8;
+                fCtx.beginPath();
+                fCtx.arc(dx, dy, 0.8 + Math.random() * 1, 0, Math.PI * 2);
+                fCtx.fillStyle = '#c9a96e';
+                fCtx.fill();
+            }
+            fCtx.globalAlpha = 1;
+
+            fCtx.restore();
+        }
+
+        function animateFloor() {
+            fCtx.clearRect(0, 0, fW, fH);
+            floorFrame++;
+
+            // Spawn new hair periodically
+            spawnTimer++;
+            if (spawnTimer > 20 && floorHair.length < MAX_HAIR) {
+                var stillFalling = 0;
+                for (var c = 0; c < floorHair.length; c++) {
+                    if (floorHair[c].state === 'falling') stillFalling++;
+                }
+                if (stillFalling < 8) {
+                    floorHair.push(createFloorHair());
+                    spawnTimer = 0;
+                }
+            }
+
+            // Draw floor surface
+            var floorGrad = fCtx.createLinearGradient(0, floorY - 5, 0, fH);
+            floorGrad.addColorStop(0, '#2e2620');
+            floorGrad.addColorStop(0.3, '#282018');
+            floorGrad.addColorStop(1, '#1e1a14');
+            fCtx.fillStyle = floorGrad;
+            fCtx.fillRect(0, floorY - 2, fW, fH - floorY + 2);
+
+            // Wood grain lines
+            fCtx.strokeStyle = 'rgba(60, 50, 35, 0.12)';
+            fCtx.lineWidth = 1;
+            for (var g = 0; g < 6; g++) {
+                var gy = floorY + 2 + g * ((fH - floorY) / 6);
+                fCtx.beginPath();
+                fCtx.moveTo(0, gy);
+                fCtx.lineTo(fW, gy);
+                fCtx.stroke();
+            }
+
+            // Floor edge highlight
+            fCtx.strokeStyle = 'rgba(100, 85, 65, 0.2)';
+            fCtx.lineWidth = 1;
+            fCtx.beginPath();
+            fCtx.moveTo(0, floorY - 2);
+            fCtx.lineTo(fW, floorY - 2);
+            fCtx.stroke();
+
+            // Move vacuum
+            vac.x += vac.speed * vac.dir;
+            if (vac.x < fW * 0.08) vac.dir = 1;
+            if (vac.x > fW * 0.92) vac.dir = -1;
+
+            // Update and draw all hair
+            for (var i = floorHair.length - 1; i >= 0; i--) {
+                var h = floorHair[i];
+
+                if (h.state === 'falling') {
+                    // Fall with drift and rotation
+                    h.y += h.speed;
+                    h.x += h.drift;
+                    h.rot += h.rotSpeed;
+                    h.drift += (Math.random() - 0.5) * 0.01;
+                    h.drift *= 0.99;
+
+                    // Check if it hit the floor
+                    if (h.y >= floorY - Math.random() * 8) {
+                        h.state = 'landed';
+                        h.landedY = h.y;
+                        h.rotSpeed = 0;
+                        h.speed = 0;
+                    }
+
+                    drawFloorHairStrand(h);
+
+                } else if (h.state === 'landed') {
+                    // Sitting on the floor — check if vacuum is near
+                    var nozzleCenter = vac.x;
+                    var distToVac = Math.abs(h.x - nozzleCenter);
+
+                    if (distToVac < vac.radius + 5) {
+                        h.state = 'sucking';
+                    }
+
+                    drawFloorHairStrand(h);
+
+                } else if (h.state === 'sucking') {
+                    // Animate toward the vacuum nozzle
+                    h.x += (vac.x - h.x) * 0.12;
+                    h.y += (vac.y + 18 - h.y) * 0.12;
+                    h.rot += 0.1;
+                    h.opacity -= 0.025;
+                    h.len *= 0.97;
+
+                    if (h.opacity <= 0.02) {
+                        h.state = 'gone';
+                    } else {
+                        drawFloorHairStrand(h);
+                    }
+
+                }
+                // 'gone' — don't draw, will be cleaned up
+            }
+
+            // Clean up gone hair
+            floorHair = floorHair.filter(function(h) { return h.state !== 'gone'; });
+
+            // Draw vacuum on top
+            drawVacuum();
+
+            requestAnimationFrame(animateFloor);
+        }
+
+        animateFloor();
+
+        window.addEventListener('resize', function() {
+            resizeFloor();
+        });
+
+        // ============================================
+        // VACUUM SOUND — real audio file
+        // Starts muted, toggle with button.
+        // Volume increases as you scroll toward the floor.
+        // ============================================
+        var vacAudio = new Audio('vacuum.mp3');
+        vacAudio.loop = true;
+        vacAudio.volume = 0;
+        var vacSoundOn = false;
+
+        function updateVacVolume() {
+            if (!vacSoundOn) return;
+            var scrollMax = document.documentElement.scrollHeight - window.innerHeight;
+            var scrollPct = scrollMax > 0 ? window.scrollY / scrollMax : 0;
+            vacAudio.volume = Math.min(Math.pow(scrollPct, 2) * 0.7, 1);
+        }
+
+        window.addEventListener('scroll', updateVacVolume);
+
+        var soundBtn = document.getElementById('soundBtn');
+        soundBtn.addEventListener('click', function() {
+            if (!vacSoundOn) {
+                vacAudio.play();
+                vacSoundOn = true;
+                soundBtn.classList.remove('muted');
+                soundBtn.title = 'Mute vacuum sounds';
+                updateVacVolume();
+            } else {
+                vacSoundOn = false;
+                vacAudio.pause();
+                vacAudio.volume = 0;
+                soundBtn.classList.add('muted');
+                soundBtn.title = 'Unmute vacuum sounds';
+            }
+        });
+    </script>
+
+</body>
+</html>
